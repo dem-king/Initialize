@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Onboarding Vibe"
+  short_description: "Triage repos and build right-sized onboarding docs"
+  default_prompt: "Use $project-onboarding-vibe to classify this repository, choose a right-sized onboarding profile, create reusable docs, and decide when to use Graphify or Understand Anything."
